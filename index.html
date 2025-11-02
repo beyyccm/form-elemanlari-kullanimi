@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Bu HTML dosyası basit bir kayıt formu örneği içerir -->
+<html lang="tr">
+<head>
+    <!-- Karakter seti ve viewport ayarları -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıt Formu</title>
+    <!-- Form stil tanımlamaları -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .radio-group {
+            margin: 10px 0;
+        }
+        .radio-group label {
+            display: inline;
+            margin-right: 15px;
+            font-weight: normal;
+        }
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>Kayıt Formu</h1>
+    <!-- Form başlangıcı - POST metodu ile veri gönderimi -->
+    <form action="#" method="POST">
+        <!-- Ad alanı -->
+        <div class="form-group">
+            <label for="ad">Adınız:</label>
+            <input type="text" id="ad" name="ad" required>
+        </div>
+
+        <!-- Soyad alanı -->
+        <div class="form-group">
+            <label for="soyad">Soyadınız:</label>
+            <input type="text" id="soyad" name="soyad" required>
+        </div>
+
+        <!-- E-posta alanı -->
+        <div class="form-group">
+            <label for="email">E-posta Adresiniz:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <!-- Parola alanı -->
+        <div class="form-group">
+            <label for="parola">Parolanız:</label>
+            <input type="password" id="parola" name="parola" required>
+        </div>
+
+        <!-- Cinsiyet seçimi -->
+        <div class="form-group">
+            <label>Cinsiyet:</label>
+            <div class="radio-group">
+                <input type="radio" id="erkek" name="cinsiyet" value="erkek" required>
+                <label for="erkek">Erkek</label>
+                <input type="radio" id="kadin" name="cinsiyet" value="kadin" required>
+                <label for="kadin">Kadın</label>
+            </div>
+        </div>
+
+        <!-- Favori meyve seçimi -->
+        <div class="form-group">
+            <label for="meyve">Favori Meyveniz:</label>
+            <select id="meyve" name="meyve" required>
+                <option value="">Seçiniz...</option>
+                <option value="elma">Elma</option>
+                <option value="muz">Muz</option>
+                <option value="cilek">Çilek</option>
+                <option value="portakal">Portakal</option>
+                <option value="kiraz">Kiraz</option>
+            </select>
+        </div>
+
+        <!-- Mesaj alanı -->
+        <div class="form-group">
+            <label for="mesaj">Mesajınız:</label>
+            <textarea id="mesaj" name="mesaj" required></textarea>
+        </div>
+
+        <!-- Gönder butonu -->
+        <button type="submit">Gönder</button>
+    </form>
+</body>
+</html>
